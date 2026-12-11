@@ -1,0 +1,1 @@
+import"./configurator.BL5IEEvQ.js";
